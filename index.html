@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>待办事项应用</title>
+    <!-- 引入外部 CSS 样式文件 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 主容器 -->
+    <div class="container">
+        <!-- 标题 -->
+        <h1>📝 Rina的待办事项</h1>
+
+        <!-- 输入区域 -->
+        <div class="input-section">
+            <!-- 文本输入框 -->
+            <input
+                type="text"
+                id="todoInput"
+                placeholder="输入新的待办事项..."
+                autocomplete="off"
+            >
+            <!-- 添加按钮 -->
+            <button id="addBtn">添加</button>
+        </div>
+
+        <!-- 统计信息 -->
+        <div class="stats">
+            <span>总计: <strong id="totalCount">0</strong></span>
+            <span>已完成: <strong id="completedCount">0</strong></span>
+            <span>未完成: <strong id="pendingCount">0</strong></span>
+        </div>
+
+        <!-- 待办事项列表 -->
+        <ul id="todoList" class="todo-list">
+            <!-- 这里会通过 JavaScript 动态添加待办事项 -->
+        </ul>
+
+        <!-- 清空按钮 -->
+        <button id="clearBtn" class="clear-btn">清空已完成</button>
+    </div>
+
+    <!-- 自定义提示框 -->
+    <div id="toast" class="toast"></div>
+
+    <!-- 自定义确认框 -->
+    <div id="confirmModal" class="modal">
+        <div class="modal-content">
+            <p id="confirmMessage"></p>
+            <div class="modal-buttons">
+                <button id="confirmYes" class="btn-yes">确定</button>
+                <button id="confirmNo" class="btn-no">取消</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 引入外部 JavaScript 文件 -->
+    <script src="app.js"></script>
+</body>
+</html>
